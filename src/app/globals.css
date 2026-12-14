@@ -1,26 +1,31 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-sans-family), "Avenir", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-serif-family), Georgia, serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Site chrome (matches 1planit.com) */
+  --color-header: #f2f2f2;
+
+  /* Brand */
+  --color-ink: #13294b;
+  --color-coral: #f47856;
+  --color-coral-dark: #e0603d;
+  --color-sand: #f7f5f2;
+  --color-brand-ink: #13294b;
+  --color-brand-blue: #2f5d8c;
+  --color-brand-orange: #e2725b;
+  --color-brand-coral: #f0805a;
+
+  --spacing-13: 3.25rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #1d2433;
+  font-family: var(--font-sans);
 }
+
+/* Hide scrollbars on horizontal chip rows */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
